@@ -20,11 +20,11 @@ document.querySelector("#current-year").textContent = String(new Date().getFullY
 
 const butterflyHues = [0, 55, 115, 185, 245, 300];
 const glitterColors = ["#d886a2", "#a58bcb", "#69a99e", "#d9b866"];
-const butterfliesPerPress = 28;
+const butterfliesPerPress = 12;
 const butterflyClusterRings = [
-  { count: 6, radius: 0.4, start: 0 },
-  { count: 9, radius: 0.72, start: 6 },
-  { count: 13, radius: 1, start: 15 },
+  { count: 3, radius: 0.4, start: 0 },
+  { count: 4, radius: 0.72, start: 3 },
+  { count: 5, radius: 1, start: 7 },
 ];
 const occupiedSpaceSelector = "header, footer, a, button, input, textarea, select, summary, p, h1, h2, h3, h4, li, article, aside, figure, img, svg, [role], [contenteditable='true'], .paper-card, .hero-art";
 
