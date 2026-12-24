@@ -223,7 +223,7 @@ h1, h2, h3, p { margin-top: 0; }
 .contact-card::before { top: -156px; left: -60px; }.contact-card::after { right: -78px; bottom: -190px; width: 330px; height: 330px; }
 .contact-mascot { position: absolute; z-index: 2; top: 20px; right: clamp(22px, 6vw, 58px); width: clamp(88px, 11vw, 118px); padding: 4px; border: 1px solid rgba(255, 255, 255, .95); border-radius: 14px; background: #fff; box-shadow: 0 8px 20px rgba(50, 79, 91, .16); transform: rotate(5deg); }
 .contact-mascot-bottom { top: auto; right: auto; bottom: 20px; left: clamp(22px, 6vw, 58px); width: clamp(88px, 11vw, 118px); height: clamp(88px, 11vw, 118px); object-fit: cover; object-position: center; transform: rotate(-5deg); }
-.contact-content { position: relative; z-index: 1; width: min(100%, 780px); }
+.contact-content { position: relative; z-index: 1; width: min(100%, 900px); margin: 0 auto; }
 .contact-links { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 17px; }
 .contact-link { display: inline-flex; min-height: 52px; align-items: center; gap: 9px; padding: 0 17px; border: 1px solid #e7e7e5; border-radius: 999px; color: #25282c; background: rgba(255, 255, 255, .8); font-size: 12px; font-weight: 700; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
 .contact-link:hover { transform: translateY(-2px); border-color: #b8d5d0; }
