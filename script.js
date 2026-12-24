@@ -18,6 +18,18 @@ siteNav.addEventListener("click", (event) => {
 
 document.querySelector("#current-year").textContent = String(new Date().getFullYear());
 
+const contactForm = document.querySelector("#contact-form");
+contactForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const name = document.querySelector("#contact-name").value.trim();
+  const email = document.querySelector("#contact-email").value.trim();
+  const message = document.querySelector("#contact-message").value.trim();
+  const subject = encodeURIComponent(`Portfolio message from ${name}`);
+  const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`);
+
+  window.location.href = `mailto:abelkacem412@gmail.com?subject=${subject}&body=${body}`;
+});
+
 const butterflyHues = [0, 55, 115, 185, 245, 300];
 const glitterColors = ["#d886a2", "#a58bcb", "#69a99e", "#d9b866"];
 const butterfliesPerPress = 12;
